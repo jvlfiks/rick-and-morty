@@ -1,4 +1,4 @@
-# Rick & Morty
+# Rick & Morty App (iOS Coding Challenge)
 
 ## How to Run
 
